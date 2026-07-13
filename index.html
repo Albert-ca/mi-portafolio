@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luis Alberto Huamayalli | Data Science & Estadística</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Iconos Boxicons para un look moderno -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <main class="portfolio-container">
+        
+        <!-- PANEL LATERAL: Información de Contacto Fija -->
+        <aside class="sidebar">
+            <div class="profile-info">
+                <figure class="avatar-box">
+                    <img src="assets/perfil.png" alt="Luis Alberto Huamayalli">
+                </figure>
+                <div class="info-content">
+                    <h1 class="name">Alberto Huamayalli</h1>
+                    <p class="title">Data Scientist & Statistician</p>
+                </div>
+            </div>
+
+            <div class="sidebar-info-divider"></div>
+
+            <ul class="contacts-list">
+                <li class="contact-item">
+                    <div class="icon-box"><i class='bx bx-envelope'></i></div>
+                    <div class="contact-info">
+                        <p class="contact-title">Email</p>
+                        <a href="mailto:albertohuamayalli@gmail.com" class="contact-link">albertohuamayalli@gmail.com</a>
+                    </div>
+                </li>
+                <li class="contact-item">
+                    <div class="icon-box"><i class='bx bx-phone'></i></div>
+                    <div class="contact-info">
+                        <p class="contact-title">Teléfono</p>
+                        <a href="tel:+51912177651" class="contact-link">+51 912 177 651</a>
+                    </div>
+                </li>
+                <li class="contact-item">
+                    <div class="icon-box"><i class='bx bx-current-location'></i></div>
+                    <div class="contact-info">
+                        <p class="contact-title">Ubicación</p>
+                        <address>Lima, Perú</address>
+                    </div>
+                </li>
+                <li class="contact-item">
+                    <div class="icon-box"><i class='bx bx-graduation'></i></div>
+                    <div class="contact-info">
+                        <p class="contact-title">Educación</p>
+                        <span class="contact-link">Estadística e Informática (UNALM)</span>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="sidebar-info-divider"></div>
+
+            <div class="social-list">
+                <a href="https://www.linkedin.com/in/luis-huamayalli-a4b489332/" target="_blank" class="social-link"><i class='bx bxl-linkedin-square'></i></a>
+                <a href="https://github.com/Albert-ca" target="_blank" class="social-link"><i class='bx bxl-github' ></i></a>
+                <a href="https://rpubs.com/Alberto_Huamayalli" target="_blank" class="social-link"><i class='bx bx-code-block'></i></a>
+            </div>
+
+            <a href="assets/cv.pdf" download class="download-cv-btn">
+                <i class='bx bx-download'></i> Descargar CV
+            </a>
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL: Sistema Dinámico de Pestañas -->
+        <div class="main-content">
+            
+            <!-- Barra de Navegación Superior -->
+            <nav class="navbar-top">
+                <ul class="navbar-list-top">
+                    <li><button class="nav-tab-btn" data-nav-btn="about">Acerca de</button></li>
+                    <li><button class="nav-tab-btn" data-nav-btn="resume">Currículum</button></li>
+                    <li><button class="nav-tab-btn active" data-nav-btn="portfolio">Portafolio</button></li>
+                    <li><button class="nav-tab-btn" data-nav-btn="certificates">Certificados</button></li>
+                    <li><button class="nav-tab-btn" data-nav-btn="research">Investigación</button></li>
+                    <li><button class="nav-tab-btn" data-nav-btn="contact">Contacto</button></li>
+                </ul>
+            </nav>
+
+            <!-- SECCIÓN 1: ACERCA DE MÍ -->
+            <article class="about-section" data-page="about">
+                <header>
+                    <h2 class="h2 article-title">Acerca de mí</h2>
+                </header>
+                
+                <section class="about-text">
+                    <div class="metrics-highlights">
+                        <div class="metric-card"><span>8.º Ciclo</span><p>Estadística UNALM</p></div>
+                        <div class="metric-card"><span>Top 10%</span><p>Décimo Superior</p></div>
+                        <div class="metric-card"><span>2+ Becas</span><p>Por Excelencia</p></div>
+                    </div>
+
+                    <p>
+                        Estudiante de 8.º ciclo de <strong>Estadística e Informática en la Universidad Nacional Agraria La Molina</strong>, ubicado en el <strong>Décimo Superior</strong> de la especialidad. Cuento con un sólido trasfondo en analítica cuantitativa, modelamiento estadístico y optimización de procesos mediante la programación avanzada en Python, R y SQL.
+                    </p>
+                    <p>
+                        Actualmente me desempeño como <strong>Practicante de Data Science en Claro Perú</strong>, donde diseño e implemento flujos lógicos y automatizaciones para agentes de IA, gestiono pipelines de datos masivos en entornos Cloud (Databricks/Azure) y aplico técnicas analíticas rigurosas para asegurar la calidad y consistencia de la información corporativa, impulsando la eficiencia operativa y decisiones estratégicas de negocio.
+                    </p>
+                </section>
+
+                <div class="tech-pills-container">
+                    <span class="tech-pill">Data Science</span>
+                    <span class="tech-pill">Modelamiento Estadístico</span>
+                    <span class="tech-pill">Cloud Computing (Databricks/Azure)</span>
+                    <span class="tech-pill">Optimización de Queries (SQL)</span>
+                    <span class="tech-pill">Automatización de Procesos (VBA/Copilot Studio)</span>
+                    <span class="tech-pill">Análisis Exploratorio de Datos (EDA)</span>
+                </div>
+
+                <section class="services">
+                    <h3 class="h3 service-title">Áreas de Especialización</h3>
+                    <div class="service-grid">
+                        <div class="service-item">
+                            <i class='bx bx-data service-icon'></i>
+                            <div class="service-content">
+                                <h4>Ingeniería y Calidad de Datos (QA)</h4>
+                                <p>Construcción y optimización de queries complejos en SQL Server y Oracle, procesamiento distribuido con PySpark y auditoría automatizada de datos a gran escala.</p>
+                            </div>
+                        </div>
+                        <div class="service-item">
+                            <i class='bx bx-bar-chart-alt-2 service-icon'></i>
+                            <div class="service-content">
+                                <h4>Modelamiento y Muestreo Avanzado</h4>
+                                <p>Aplicación de técnicas de muestreo estadístico estratificado, tratamiento crítico de outliers/imputaciones y diseño analítico orientado al negocio.</p>
+                            </div>
+                        </div>
+                        <div class="service-item">
+                            <i class='bx bx-bot service-icon'></i>
+                            <div class="service-content">
+                                <h4>Automatización de Procesos Inteligentes</h4>
+                                <p>Desarrollo de flujos automatizados utilizando Microsoft Copilot Studio, Power Automate y macros avanzadas en VBA para mitigar la carga operativa.</p>
+                            </div>
+                        </div>
+                        <div class="service-item">
+                            <i class='bx bx-line-chart service-icon'></i>
+                            <div class="service-content">
+                                <h4>Business Intelligence & Scoring</h4>
+                                <p>Traducción de datos en insights estratégicos e indicadores mediante tableros de control avanzados y fundamentos sólidos de Credit Scoring.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+
+            <!-- SECCIÓN 2: TRAYECTORIA (CURRÍCULUM) -->
+            <article class="resume-section" data-page="resume">
+                <header>
+                    <h2 class="h2 article-title">Trayectoria Profesional</h2>
+                </header>
+
+                <div class="timeline-container">
+                    <div class="timeline-title-wrapper">
+                        <i class='bx bx-briefcase-alt-2'></i>
+                        <h3 class="h3">Experiencia Laboral</h3>
+                    </div>
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="timeline-item-title">Practicante Preprofesional de Data Science</h4>
+                            <span class="company-date">América Móvil - Claro Perú | Enero 2026 — Actualidad</span>
+                            <p class="timeline-text">
+                                Despliegue de soluciones analíticas interactivas y soporte transversal a las áreas de Gestión Humana, Legal y Calidad:
+                            </p>
+                            <ul class="experience-bullets">
+                                <li><strong>Automatización con IA:</strong> Diseño e implementación de flujos lógicos para agentes de IA en Microsoft Copilot Studio, optimizando tiempos de respuesta.</li>
+                                <li><strong>Cloud Analytics:</strong> Programación y depuración de scripts analíticos en Python dentro de entornos Databricks/Azure sobre repositorios masivos.</li>
+                                <li><strong>Optimización Estadística:</strong> Reducción de costos computacionales mediante el diseño de técnicas de muestreo estadístico estratificado en bases corporativas masivas.</li>
+                                <li><strong>Calidad de Datos:</strong> Conducción de procesos de EDA rigurosos, manejo crítico de outliers y auditorías comparativas automáticas versus outputs algorítmicos.</li>
+                            </ul>
+                            <div class="tech-tags"><span>Python</span><span>Databricks</span><span>SQL</span><span>Copilot Studio</span><span>Azure</span></div>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="timeline-container" style="margin-top: 2.5rem;">
+                    <div class="timeline-title-wrapper">
+                        <i class='bx bx-book-bookmark'></i>
+                        <h3 class="h3">Educación Académica</h3>
+                    </div>
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="timeline-item-title">Ingeniería Estadística Informática</h4>
+                            <span class="company-date">Universidad Nacional Agraria La Molina | 8.º Ciclo</span>
+                            <p class="timeline-text">Perteneciente al <strong>Décimo Superior</strong> de la especialidad. Sólida formación en inferencia estadística, análisis multivariado, muestreo computacional y optimización matemática.</p>
+                        </li>
+                    </ol>
+                </div>
+
+                <section class="skills-section">
+                    <h3 class="h3 internal-title">Stack de Competencias Técnicas Avanzadas</h3>
+                    <div class="skills-grid-container">
+                        
+                        <div class="skill-category-block">
+                            <h4 class="category-title-tech"><i class='bx bx-code-alt'></i> Lenguajes de Programación</h4>
+                            <ul class="skills-list">
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>Python</h5><data value="95">95%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 95%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>SQL</h5><data value="88">88%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 88%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>R</h5><data value="86">86%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 86%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>PySpark</h5><data value="85">85%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 85%;"></div></div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category-block">
+                            <h4 class="category-title-tech"><i class='bx bx-brain'></i> Machine Learning & Deep Learning</h4>
+                            <ul class="skills-list">
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>Scikit-learn / XGBoost / LightGBM</h5><data value="92">92%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 92%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>Deep Learning (CNN/RNN)</h5><data value="89">89%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 89%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>TensorFlow / Keras / PyTorch</h5><data value="87">87%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 87%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>NLP (Procesamiento de Lenguaje)</h5><data value="87">87%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 87%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>MLflow / MLOps</h5><data value="85">85%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 85%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>SHAP / Explicabilidad de Modelos</h5><data value="85">85%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 85%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>Polars (Alto Rendimiento)</h5><data value="80">80%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%;"></div></div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category-block">
+                            <h4 class="category-title-tech"><i class='bx bx-bot'></i> IA Generativa & LLMs</h4>
+                            <ul class="skills-list">
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>Azure OpenAI</h5><data value="88">88%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 88%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>LLMs / Embeddings</h5><data value="87">87%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 87%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>RAG & Agentes de IA</h5><data value="86">86%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 86%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>MCP (Model Context Protocol)</h5><data value="84">84%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 84%;"></div></div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category-block">
+                            <h4 class="category-title-tech"><i class='bx bx-cloud'></i> Analytics, Cloud & Herramientas</h4>
+                            <ul class="skills-list">
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>Power BI</h5><data value="88">88%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 88%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>Pipelines ETL</h5><data value="87">87%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 87%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>Git / Docker</h5><data value="87">87%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 87%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>Azure / Azure ML</h5><data value="86">86%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 86%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>Databricks</h5><data value="85">85%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 85%;"></div></div>
+                                </li>
+                                <li class="skills-item">
+                                    <div class="title-wrapper"><h5>AWS</h5><data value="80">80%</data></div>
+                                    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%;"></div></div>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </section>
+            </article>
+
+            <!-- SECCIÓN 3: PORTAFOLIO (REDISEÑADA ACTIVA) -->
+            <article class="portfolio-section active" data-page="portfolio">
+                <header>
+                    <h2 class="h2 article-title">Portafolio</h2>
+                </header>
+
+                <div class="projects-showcase-grid">
+                    
+                    <div class="project-showcase-card">
+                        <div class="project-banner-wrapper">
+                            <img src="assets/banner-rag.jpg" alt="Arquitectura RAG Mentor Digital" class="project-banner-img">
+                            <div class="banner-footer-title">
+                                <span>Mentor Digital · Generative AI & Orchestration</span>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-category-tag">RAG ARCHITECTURE • AGENTES DE IA</span>
+                            <h3 class="project-card-title">Mentor Digital · RAG Avanzado y Agentes de Razonamiento</h3>
+                            <p class="project-card-description">
+                                Sistema corporativo end-to-end implementado en Azure AI Foundry y Copilot Studio. Optimización del motor de búsqueda documental mediante arquitecturas de recuperación avanzadas usando embedding HyDE, bi-encoders y cross-encoders para re-ranking, reduciendo alucinaciones y garantizando fidelidad semántica en entornos empresariales altamente regulados.
+                            </p>
+                            <div class="project-card-pills">
+                                <span>Azure AI</span><span>LangChain</span><span>Embeddings</span><span>HyDE</span><span>Copilot Studio</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-showcase-card">
+                        <div class="project-banner-wrapper">
+                            <img src="assets/banner-scoring.jpg" alt="Modelamiento Credit Scoring" class="project-banner-img">
+                            <div class="banner-footer-title">
+                                <span>Credit Scoring Risk Model · Risk Analytics</span>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-category-tag">RISK ANALYTICS • MACHINE LEARNING</span>
+                            <h3 class="project-card-title">Credit Scoring · Modelo Predictivo de Riesgo Financiero</h3>
+                            <p class="project-card-description">
+                                Desarrollo y calibración de un framework analítico para mitigar el riesgo crediticio en carteras bancarias masivas. Tratamiento crítico de datos altamente desbalanceados mediante técnicas avanzadas de balanceo SMOTE, validación sin fuga, y optimización de variables complejas a través del cálculo estricto de métricas sectoriales de Weight of Evidence (WoE) e Information Value (IV) optimizado con CatBoost y LightGBM.
+                            </p>
+                            <div class="project-card-pills">
+                                <span>CatBoost</span><span>LightGBM</span><span>SMOTE</span><span>WoE / IV</span><span>Risk Analytics</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-showcase-card">
+                        <div class="project-banner-wrapper">
+                            <img src="assets/banner-nba.jpg" alt="Next Best Action Diagram" class="project-banner-img">
+                            <div class="banner-footer-title">
+                                <span>Next Best Action Engine · Optimization</span>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-category-tag">MACHINE LEARNING • OPTIMIZACIÓN</span>
+                            <h3 class="project-card-title">Next Best Action · Motor de Propensión Comercial BCP</h3>
+                            <p class="project-card-description">
+                                Simulación a escala real basada en el Bootcamp del BCP para la asignación inteligente de la siguiente mejor acción comercial. Implementación de flujos de propensión mediante modelos de clasificación probabilística, integrando pipelines automáticos de datos que maximizan la conversión cruzada de productos financieros mediante la optimización de funciones de recompensa.
+                            </p>
+                            <div class="project-card-pills">
+                                <span>Scikit-Learn</span><span>Python</span><span>Pipelines ETL</span><span>Optimización</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <h3 class="h3 github-title-integration"><i class='bx bxl-github'></i> Repositorios Públicos Seleccionados</h3>
+                <div id="github-repos" class="projects-showcase-grid">
+                    <p class="loading-text">Sincronizando con los repositorios de GitHub...</p>
+                </div>
+            </article>
+
+            <!-- SECCIÓN 4: CERTIFICADOS (REDISEÑO DE ALTA FIDELIDAD) -->
+            <article class="certificates-section" data-page="certificates">
+                <header>
+                    <h2 class="h2 article-title">Certificados</h2>
+                </header>
+
+                <div class="certificates-grid">
+                    
+                    <!-- Certificado 1: SQL BI -->
+                    <a href="https://drive.google.com/file/d/1d7k7swbSuu3cuxZDIX4uhaoxskk2vXkN/view?usp=sharing" target="_blank" class="certificate-card">
+                        <div class="cert-icon-box"><i class='bx bx-data'></i></div>
+                        <div class="cert-info-content">
+                            <h3 class="cert-card-title">SQL SERVER FOR BI</h3>
+                            <p class="cert-institution">DMC Perú</p>
+                            <p class="cert-date">Especialización Avanzada</p>
+                        </div>
+                    </a>
+
+                    <!-- Certificado 2: Credit Scoring -->
+                    <a href="https://drive.google.com/file/d/1Ubc7Wa8zQVKZC-BuWvCpfzxxDqhnRaIy/view?usp=sharing" target="_blank" class="certificate-card">
+                        <div class="cert-icon-box"><i class='bx bx-layers'></i></div>
+                        <div class="cert-info-content">
+                            <h3 class="cert-card-title">Especialización de Credit Scoring</h3>
+                            <p class="cert-institution">Insituto de Analítica y Negocios</p>
+                            <p class="cert-date">Riesgo Minorista & Modelamiento</p>
+                        </div>
+                    </a>
+
+                    <!-- Certificado : Analítica y Gestión de datos con Power Bi, SQL y Python -->
+                    <a href="https://drive.google.com/file/d/1clUJUEYQj_-biUN5gvi4xsa7p5DhLEke/view?usp=sharing" target="_blank" class="certificate-card">
+                        <div class="cert-icon-box"><i class='bx bx-layers'></i></div>
+                        <div class="cert-info-content">
+                            <h3 class="cert-card-title">Analítica y Gestión de datos con Power Bi, SQL y Python</h3>
+                            <p class="cert-institution">Universidad Nacional Agraria La Molina</p>
+                            <p class="cert-date">Facultad de Economía y Planificación</p>
+                        </div>
+                    </a>
+
+                    <!-- Certificado 3: DataCamp Python -->
+                    <a href="https://drive.google.com/drive/u/0/folders/1SpnggcroJ-cZhoLIYd04Ls1-6W7lNVcH" target="_blank" class="certificate-card">
+                        <div class="cert-icon-box"><i class='bx bx-code-alt'></i></div>
+                        <div class="cert-info-content">
+                            <h3 class="cert-card-title">Intermediate Python Credential</h3>
+                            <p class="cert-institution">DataCamp Academy</p>
+                            <p class="cert-date">Validación de Código e Ingeniería</p>
+                        </div>
+                    </a>
+
+                    <!-- Certificado 4: BI & Visualización -->
+                    <a href="https://drive.google.com/file/d/1TjO_5_KZ7ePjauevHE_5HRqXWSTP9o3F/view?usp=sharing" target="_blank" class="certificate-card">
+                        <div class="cert-icon-box"><i class='bx bx-bar-chart-alt-2'></i></div>
+                        <div class="cert-info-content">
+                            <h3 class="cert-card-title">Python: de usuario a explorador de datos</h3>
+                            <p class="cert-institution">Laboratorio de Datos Sociales</p>
+                            <p class="cert-date">Diseño de Dashboards Corporativos</p>
+                        </div>
+                    </a>
+
+                    <!-- Certificado 5: Bootcamp BCP -->
+                    <a href="https://drive.google.com/file/d/1EdI1K3x7q-cklfRz_t5ZEtjUGSFmii64/view?usp=sharing" target="_blank" class="certificate-card">
+                        <div class="cert-icon-box"><i class='bx bx-desktop'></i></div>
+                        <div class="cert-info-content">
+                            <h3 class="cert-card-title">Bootcamp Caso Real ESAN/BCP Datafest 2025: Next Best Action</h3>
+                            <p class="cert-institution">Banco de Crédito del Perú</p>
+                            <p class="cert-date">Machine Learning & Optimización</p>
+                        </div>
+                    </a>
+
+                    <!-- Certificado 6: Competencias Digitales -->
+                    <a href="https://drive.google.com/drive/u/0/folders/1y7LDHouFaQnyLYKpQqMjweMYh5121rj6" target="_blank" class="certificate-card">
+                        <div class="cert-icon-box"><i class='bx bx-globe'></i></div>
+                        <div class="cert-info-content">
+                            <h3 class="cert-card-title">Competencias Digitales para Jóvenes</h3>
+                            <p class="cert-institution">Jóvenes Iberoamericanos</p>
+                            <p class="cert-date">Beca por Excelencia Académica</p>
+                        </div>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1lQ2xnnT1yto8BdNvke9-rmwvTENTlFCg/view?usp=sharing" target="_blank" class="certificate-card">
+                        <div class="cert-icon-box"><i class='bx bx-globe'></i></div>
+                        <div class="cert-info-content">
+                            <h3 class="cert-card-title">Cómo construir Multi-agentes y RAG</h3>
+                            <p class="cert-institution">BREIT</p>
+                            <p class="cert-date">IA GEN</p>
+                        </div>
+                    </a>
+                </div>
+            </article>
+
+            <!-- SECCIÓN 5: INVESTIGACIÓN -->
+            <article class="research-section" data-page="research">
+                <header>
+                    <h2 class="h2 article-title">Investigación & Publicaciones</h2>
+                </header>
+                <div class="projects-showcase-grid">
+                    <div class="project-showcase-card">
+                        <div class="project-card-body">
+                            <span class="project-category-tag">QUANTITATIVE ANALYSIS</span>
+                            <h3 class="project-card-title">Modelos Estadísticos Computacionales</h3>
+                            <p class="project-card-description">Publicaciones analíticas de algoritmos estadísticos puros, metodologías de muestreo computacional simulación Monte Carlo desarrolladas y publicadas en RPubs.</p>
+                            <div class="project-card-pills"><span>RPubs</span><span>Estadística Teórica</span><span>R-Markdown</span></div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- SECCIÓN 6: CONTACTO -->
+            <article class="contact-section" data-page="contact">
+                <header>
+                    <h2 class="h2 article-title">Contacto</h2>
+                </header>
+                <div class="project-showcase-card" style="padding: 2rem;">
+                    <h3 class="project-card-title" style="margin-bottom: 1rem;">¿Buscas un perfil analítico de alta eficiencia para tu equipo?</h3>
+                    <p class="project-card-description">Estoy disponible para posiciones de prácticas profesionales y proyectos estratégicos de Data Science en entornos Cloud e Inteligencia Artificial.</p>
+                    <div style="margin-top: 1.5rem;">
+                        <a href="mailto:albertohuamayalli@gmail.com" class="download-cv-btn" style="display:inline-flex; width: auto; padding: 0.8rem 2rem;">
+                            <i class='bx bx-paper-plane'></i> Enviar Mensaje Directo
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
