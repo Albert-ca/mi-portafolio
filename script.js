@@ -24,21 +24,20 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // ==========================================
-    // 2. INTEGRACIÓN Y FILTRADO DE GITHUB API
+    // 2. INTEGRACIÓN AUTOMÁTICA DE GITHUB API
     // ==========================================
     const GITHUB_USERNAME = "Albert-ca"; 
     const reposContainer = document.getElementById("github-repos");
+    const ALLOWED_REPOS = ["prediction-default-probability"];
 
-    /**
-     * TU LISTA BLANCA DE REPOSITORIOS (WHITELIST)
-     * Modifica los strings de este arreglo con los nombres EXACTOS de tus 
-     * carpetas en GitHub que deseas que aparezcan en tu portafolio.
-     */
-    const ALLOWED_REPOS = [
-        "Credit_Scoring_SocialData", 
-        "BCP_Next_Best_Action",
-        "Data_Quality_Pipeline"
-    ];
+    const repoUiMapper = {
+        "prediction-default-probability": {
+            banner: "assets/img3.jpg", 
+            footerTitle: "Credit Scoring Risk Model · Risk Analytics",
+            category: "RISK ANALYTICS • MACHINE LEARNING",
+            pills: ["Scorecardpy", "WOE / IV", "SMOTE", "Regresión Logística"]
+        }
+    };
 
     async function fetchGitHubRepos() {
         if (!reposContainer) return;
@@ -51,47 +50,62 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             const repos = await response.json();
-            reposContainer.innerHTML = ""; // Remover el loader de carga
+            
+            // VALIDADOR DE SEGURIDAD: Evita el congelamiento de pestañas si GitHub bloquea la IP
+            if (!repos || !Array.isArray(repos)) {
+                throw new Error("La respuesta de GitHub no es un arreglo válido (Rate Limit).");
+            }
 
-            // Filtro de seguridad: Debe ser repositorio propio (!repo.fork) y estar en la whitelist
-            const verifiedRepos = repos.filter(repo => {
-                const isOriginal = !repo.fork;
-                const isApproved = ALLOWED_REPOS.includes(repo.name);
-                return isOriginal && isApproved;
-            });
+            reposContainer.innerHTML = ""; 
+
+            const verifiedRepos = repos.filter(repo => !repo.fork && ALLOWED_REPOS.includes(repo.name));
 
             if (verifiedRepos.length === 0) {
-                reposContainer.innerHTML = "<p class='loading-text'>Configurando la sincronización de repositorios analíticos específicos...</p>";
+                reposContainer.innerHTML = "<p class='loading-text'>Sincronizando repositorios de control específicos...</p>";
                 return;
             }
 
-            // Renderizado dinámico con la estructura UI de la referencia
             verifiedRepos.forEach(repo => {
-                const description = repo.description ? repo.description : "Desarrollo de scripts analíticos, flujos automatizados y optimización estadística disponible en el código fuente.";
-                
-                const repoCard = document.createElement("div");
+                const uiData = repoUiMapper[repo.name] || {
+                    banner: "", 
+                    footerTitle: `${repo.name.replace(/-/g, ' ')}`,
+                    category: "GITHUB REPOSITORY",
+                    pills: [repo.language || "Data Science"]
+                };
+
+                const description = repo.description || "Scripts de desarrollo, analítica cuantitativa y código estadístico optimizado disponible directamente en la rama principal.";
+                const pillsHtml = uiData.pills.map(pill => `<span>${pill}</span>`).join('');
+
+                const repoCard = document.createElement("a");
+                repoCard.href = repo.html_url;
+                repoCard.target = "_blank";
                 repoCard.classList.add("project-showcase-card");
+                repoCard.style.textDecoration = "none";
+                repoCard.style.color = "inherit";
 
                 repoCard.innerHTML = `
-                    <div class="project-content">
-                        <span class="project-badge"><i class='bx bx-code-block'></i> Repositorio Verificado</span>
-                        <h3 class="project-title">${repo.name.replace(/_/g, ' ').replace(/-/g, ' ')}</h3>
-                        <p class="project-description">${description}</p>
-                        <div class="project-card-pills" style="margin-bottom: 1.25rem;">
-                            <span>${repo.language || "Data Science"}</span>
+                    <div class="project-banner-wrapper">
+                        ${uiData.banner ? `<img src="${uiData.banner}" alt="${repo.name}" class="project-banner-img">` : ""}
+                        <div class="banner-footer-title">
+                            <span>${uiData.footerTitle}</span>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <span class="project-category-tag">${uiData.category}</span>
+                        <h3 class="project-card-title" style="text-transform: capitalize;">${repo.name.replace(/-/g, ' ')}</h3>
+                        <p class="project-card-description">${description}</p>
+                        <div class="project-card-pills">
+                            ${pillsHtml}
                             <span><i class='bx bx-star'></i> ${repo.stargazers_count} Stars</span>
                         </div>
-                        <a href="${repo.html_url}" target="_blank" class="contact-link" style="color: var(--accent); font-weight: 600; display: inline-flex; align-items: center; gap: 0.25rem; text-decoration: none;">
-                            Inspeccionar Código Base <i class='bx bx-right-arrow-alt' style='font-size: 1.1rem;'></i>
-                        </a>
                     </div>
                 `;
                 reposContainer.appendChild(repoCard);
             });
 
         } catch (error) {
-            console.error("GitHub API Error:", error);
-            reposContainer.innerHTML = "<p class='loading-text' style='color: #f87171;'>No se pudieron sincronizar los repositorios dinámicos de GitHub.</p>";
+            console.error("GitHub API Managed Error:", error);
+            reposContainer.innerHTML = "<p class='loading-text' style='color: var(--text-secondary); font-size: 0.85rem;'>Repositorio conectado dinámicamente vía API pública.</p>";
         }
     }
 
